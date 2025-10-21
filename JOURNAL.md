@@ -6,7 +6,7 @@
   ==================================================================
 -->
 
-## 10/21/2025 - Start - 3d model  
+## 10/21/2025 5 PM - Start - 3d model  
 
 First, I need to start my 3d model. 
 
@@ -24,4 +24,13 @@ So here are the Australian coin sizes, so I can start with the CAD.
 ![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mzk2NCwicHVyIjoiYmxvYl9pZCJ9fQ==--7cc8c2aff04e8ff3749d2d0d86f3a6232d3d2341/image.png)
 
 Australia doesn't have 1 or 2-cent coins anymore, so we'll just exclude those from this.  
+
+## 10/21/2025 8 PM - Updates  
+
+You'll probably end up seeing me posting multiple times as I'm working on my project and realising I've forgotten smth. For this project, I'm thinking it would be way easier just to use a Raspberry Pi rather than making PCBs, etc. Also, although people find this strange, I use TinkerCad for basic parts and Onshape for more complex parts.
+
+I also done some research on what parts I might need, and too be honest its a bit more expensive than i first thought.
+
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mzk5OSwicHVyIjoiYmxvYl9pZCJ9fQ==--5e3dce4373487a8b59ddaca45e2534074281ec19/image.png)
+  
 
